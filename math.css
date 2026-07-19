@@ -1,0 +1,86 @@
+body{
+    background-color: #25343F;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+h1{
+    margin-bottom: 5rem;
+    color: aliceblue;
+    font-size: 4rem;
+}
+.box{
+    width: 300px;
+    height: auto;
+    background: linear-gradient(to bottom, #c7cfd5, #b5b5b5);
+    padding: 20px 16px;
+    border-radius: 6px;
+    border-top: 2px solid #fff;
+    border-left: 1px solid #ffffff;
+    border-right: 1px solid #999999;
+    border-bottom: 2px solid #777777;
+    box-shadow: 0px 15px 25px rgba(0, 0, 0, 0.6),inset 0px 1px 0px rgba(255, 255, 255, 0.8);
+}
+#screenOutput{
+    height: 60px;
+    background: linear-gradient(to bottom,#BFC9D1 0%, #f0f0f0 40%, #e0e0e0 100%);
+    margin-bottom: 16px;
+    border-radius: 4px;
+    box-shadow: inset 0px 4px 6px rgba(0, 0, 0, 0.4),
+        inset 0px 1px 1px rgba(0, 0, 0, 0.2),
+        0px 1px 1px rgba(255, 255, 255, 0.9);
+    border-bottom: 1px solid #fff;
+    font-size: 2rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.button-grid{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.button-grid:last-child{
+    margin-bottom: 0;
+}
+.buttons{
+    flex:1;
+    height: 52px;
+    font-size: 1.3rem;
+    font-weight: bolder;
+    cursor: pointer;
+    outline: none;
+    transition: transform 0.05s ease, box-shadow 0.05s ease;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.5);
+    border-left: 1px solid rgba(255, 255, 255, 0.3);
+    border-right: 1px solid rgba(0, 0, 0, 0.2);
+    border-bottom: 2px solid rgba(0, 0, 0, 0.4);
+
+    background: linear-gradient(to bottom, #ffffff 0%, #e6e6e6 45%, #cecece 100%);
+    color: #222222;
+    box-shadow: 
+        0px 2px 3px rgba(0, 0, 0, 0.3),
+        inset 0px 1px 0px rgba(255, 255, 255, 0.8);
+}
+.buttons:active {
+    transform: translateY(1px);
+    box-shadow: inset 0px 2px 4px rgba(0,0,0,0.4) !important;
+}
+[id="cal"]{
+    background: linear-gradient(to bottom, #3a3a3a 0%, #2b2b2b 45%, #1e1e1e 100%) !important;
+    color: #ffffff !important;
+    box-shadow: 
+        0px 2px 3px rgba(0, 0, 0, 0.4),
+        inset 0px 1px 0px rgba(255, 255, 255, 0.2) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+#clear {
+    background: linear-gradient(to bottom, #cc0000 0%, #aa0000 45%, #880000 100%) !important;
+    color: #ffffff !important;
+    box-shadow: 
+        0px 2px 3px rgba(0, 0, 0, 0.4),
+        inset 0px 1px 0px rgba(255, 255, 255, 0.3) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
