@@ -90,7 +90,7 @@ The goal of this project was to strengthen my understanding of JavaScript by bui
 
 #  Author
 
-**Rakshitha Kondeti**
+**KONDETI RAKSHITHA**
 
 - GitHub: https://github.com/kondetirakshitha
 - LinkedIn: https://www.linkedin.com/in/kondeti-rakshitha-351977415
