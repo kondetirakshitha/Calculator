@@ -6,24 +6,24 @@ A simple and interactive calculator built using HTML5, CSS3, and JavaScript. It 
 
 #  Features
 
-- ➕ Addition
-- ➖ Subtraction
-- ✖️ Multiplication
-- ➗ Division
-- ⌨️ Keyboard Support
-- 🧹 Clear (C) Button
-- 🔄 Real-time Display Updates
-- 🚫 Division by Zero Error Handling
-- 🎨 Modern Calculator UI
-- 📱 Responsive Button Layout
+-  Addition
+-  Subtraction
+-  Multiplication
+-  Division
+-  Keyboard Support
+-  Clear (C) Button
+-  Real-time Display Updates
+-  Division by Zero Error Handling
+-  Modern Calculator UI
+-  Responsive Button Layout
 
 ---
 
 # Technologies Used
 
-- ✅ HTML5
-- ✅ CSS3
-- ✅ JavaScript
+-  HTML5
+-  CSS3
+-  JavaScript
 
 ---
 
@@ -72,13 +72,13 @@ Calculator/
 
 #  Future Improvements
 
-- 🔢 Decimal Number Support
-- 📊 Percentage (%) Operation
-- ⌫ Backspace Button
-- 🌙 Dark / Light Theme
-- 📜 Calculation History
-- 🧮 Scientific Calculator Functions
-- 💾 Memory Functions (M+, M-, MR)
+-  Decimal Number Support
+-  Percentage (%) Operation
+-  Backspace Button
+-  Dark / Light Theme
+-  Calculation History
+-  Scientific Calculator Functions
+-  Memory Functions (M+, M-, MR)
 
 ---
 
