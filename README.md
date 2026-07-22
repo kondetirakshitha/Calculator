@@ -88,7 +88,7 @@ The goal of this project was to strengthen my understanding of JavaScript by bui
 
 ---
 
-#  Author
+#  Author:
 
 **KONDETI RAKSHITHA**
 
