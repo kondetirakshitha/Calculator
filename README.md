@@ -1,10 +1,10 @@
-#  Basic Calculator
+#  Basic Calculator:
 
 A simple and interactive calculator built using HTML5, CSS3, and JavaScript. It performs basic arithmetic operations with keyboard support and provides a clean and user-friendly interface.
 
 ---
 
-#  Features
+#  Features:
 
 -  Addition
 -  Subtraction
@@ -19,7 +19,7 @@ A simple and interactive calculator built using HTML5, CSS3, and JavaScript. It 
 
 ---
 
-# Technologies Used
+# Technologies Used:
 
 -  HTML5
 -  CSS3
@@ -27,7 +27,7 @@ A simple and interactive calculator built using HTML5, CSS3, and JavaScript. It 
 
 ---
 
-#  Project Structure
+#  Project Structure:
 
 ```text
 Calculator/
@@ -40,7 +40,7 @@ Calculator/
 
 ---
 
-#  How to Run
+#  How to Run:
 
 1. Clone or download this repository.
 2. Open the project folder.
@@ -49,7 +49,7 @@ Calculator/
 
 ---
 
-#  Screenshot
+#  Screenshot:
 
 ![Calculator start](screenshots/start.jpg)
 ![Calculator operation](screenshots/operation.jpg)
@@ -57,7 +57,7 @@ Calculator/
 
 ---
 
-#  What I Learned
+#  What I Learned:
 
 - DOM Manipulation
 - Event Listeners
@@ -70,7 +70,7 @@ Calculator/
 
 ---
 
-#  Future Improvements
+#  Future Improvements:
 
 -  Decimal Number Support
 -  Percentage (%) Operation
@@ -82,7 +82,7 @@ Calculator/
 
 ---
 
-#  Project Goal
+#  Project Goal:
 
 The goal of this project was to strengthen my understanding of JavaScript by building a calculator from scratch. This project helped me practice DOM manipulation, event handling, conditional logic, and implementing arithmetic operations while creating an interactive user interface.
 
